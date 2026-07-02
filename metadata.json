@@ -1,0 +1,6 @@
+{
+  "name": "자리 바꾸기 프로그램",
+  "description": "초보자도 쉽게 사용할 수 있는 교실 자리 바꾸기 프로그램입니다. 빈자리(X) 지정 기능과 4x5 격자 형태의 무작위 자리 배치가 가능합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
